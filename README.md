@@ -1,7 +1,7 @@
 # AI Context Manager
 
 [![GitHub](https://img.shields.io/github/license/reshdesu/ai-context-manager)](https://github.com/reshdesu/ai-context-manager/blob/main/LICENSE)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![PyPI](https://img.shields.io/pypi/v/ai-context-manager)](https://pypi.org/project/ai-context-manager/)
 
 **Intelligent AI context management system for any project.**
